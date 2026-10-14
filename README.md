@@ -23,13 +23,13 @@
 
 ## 🧑‍💻 Sobre mí
 
-¡Hola! Soy **César Ruiz**, Full Stack Developer de Chile. Construyo productos completos desde la base de datos hasta la última pantalla del usuario.
+¡Hola! Soy César Ruiz, de Chile. Hago aplicaciones completas: base de datos, API y frontend. Últimamente trabajo sobre todo con Python y JavaScript.
 
-- 🚀 Desarrollo aplicaciones **full stack** con foco en **Python** y **JavaScript**
+- 🚀 Desarrollo aplicaciones full stack con foco en Python y JavaScript
 - 🐍 Backend con FastAPI, Node.js y bases de datos relacionales
 - ⚛️ Frontend con Next.js, React y React Native
-- 📱 Experiencia en apps **offline-first** para Android
-- 🌱 Siempre aprendiendo nuevas arquitecturas y buenas prácticas DevOps
+- 📱 Hice ScanStock como app offline-first para Android, para inventariar sin conexión
+- 🌱 Aprendiendo arquitectura limpia y buenas prácticas DevOps
 
 <br/>
 
@@ -136,7 +136,7 @@
 
 ### 🍇 Moscin Coop
 
-Sitio web profesional para una cooperativa vitivinicola chilena del Valle del Itata, con ecommerce integrado, autenticacion de usuarios y panel de administracion completo.
+Web para una cooperativa vitivinícola del Valle del Itata. Les armé tienda online con login y panel admin para que gestionen productos y pedidos sin depender de mí.
 
 `Next.js` `Tailwind CSS` `Framer Motion` `Stripe`
 
@@ -144,7 +144,7 @@ Sitio web profesional para una cooperativa vitivinicola chilena del Valle del It
 
 ### 📦 ScanStock
 
-App movil de gestion de inventario **offline-first** para Android. Disenada para operar sin conexion y sincronizar datos de forma confiable con el servidor.
+App Android para inventario en bodega. Funciona sin internet y sincroniza cuando vuelve la conexión. Expo + SQLite en el teléfono, FastAPI + Postgres atrás.
 
 `React Native (Expo)` `FastAPI` `PostgreSQL` `SQLite`
 
